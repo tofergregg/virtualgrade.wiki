@@ -16,4 +16,4 @@ text onto the page.
 
 - Students
 - [Graders](https://github.com/tofergregg/virtualgrade/wiki/Graders)
-- Admins
+- [Admins](https://github.com/tofergregg/virtualgrade/wiki/Admins)
