@@ -15,5 +15,5 @@ text onto the page.
 ## Users of VirtualGrade:  
 
 - Students
-- Graders
+- [Graders](https://github.com/tofergregg/virtualgrade/wiki/Graders)
 - Admins
